@@ -1,0 +1,19 @@
+/* style.css - Optional dark theme styling */
+body {
+    background-color: #d82b1b;
+    color: white;
+}
+h1, h2, h3 {
+    color: #f39c12;
+}
+.stButton>button {
+    background-color: #f39c12;
+    color: rgb(223, 18, 18);
+    font-weight: bold;
+    border-radius: 8px;
+}
+.auth-box {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 12px;
+}

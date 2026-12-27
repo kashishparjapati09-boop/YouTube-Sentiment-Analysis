@@ -1,0 +1,7 @@
+streamlit
+nltk
+pandas
+matplotlib
+seaborn
+textblob
+google-api-python-client
